@@ -1,0 +1,411 @@
+/* ===========================
+   الإعدادات العامة
+=========================== */
+:root {
+  --green: #3fa349;
+  --dark-green: #234924;
+  --brown: #6b3e2b;
+  --light: #f6f6f6;
+  --muted: #777;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Tahoma, Arial, sans-serif;
+  background: #f2f6f3;
+  color: #222;
+  direction: rtl;
+}
+
+/* ===========================
+   شريط التوب بار
+=========================== */
+.topbar {
+  background: var(--brown);
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 13px;
+  text-align: center;
+}
+
+/* ===========================
+   الهيدر
+=========================== */
+.header {
+  background: #fff;
+  border-bottom: 1px solid #e6e6e6;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.header-info {
+  background: #1d7f2a;
+  color: #fff;
+  font-size: 13px;
+  padding: 6px 12px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.header-center {
+  text-align: center;
+  padding: 10px 0;
+}
+
+.logo-title {
+  font-size: 26px;
+  font-weight: bold;
+  color: #2b3e2f;
+}
+
+.header-search {
+  background: #5a3826;
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  position: relative;
+}
+
+.header-search input {
+  width: 100%;
+  padding: 14px 45px 14px 14px;
+  border-radius: 30px;
+  border: none;
+  font-size: 16px;
+  background: #7a523e;
+  color: #fff;
+}
+
+.search-icon {
+  position: absolute;
+  left: 25px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 22px;
+  color: white;
+}
+
+#filterSelect {
+  padding: 10px 14px;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  background: #fff;
+}
+
+/* ===========================
+   القائمة الجانبية
+=========================== */
+#menu-btn {
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: #4CAF50;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  z-index: 999;
+  font-weight: bold;
+}
+
+#side-menu {
+  position: fixed;
+  top: 0;
+  right: -300px;
+  width: 300px;
+  height: 100%;
+  background: #fff;
+  box-shadow: -2px 0 5px rgba(0,0,0,0.3);
+  z-index: 1000;
+  transition: 0.3s;
+  padding: 15px;
+  overflow-y: auto;
+}
+
+#close-menu {
+  font-size: 22px;
+  cursor: pointer;
+  color: #4CAF50;
+  font-weight: bold;
+}
+
+#side-menu h3 {
+  color: #4CAF50;
+  margin-top: 10px;
+}
+
+#side-menu ul {
+  list-style: none;
+  padding: 0;
+  line-height: 2;
+}
+
+#side-menu li {
+  cursor: pointer;
+  padding: 4px 0;
+}
+
+/* ===========================
+   الناف بار العلوي
+=========================== */
+.main-nav {
+  background: var(--green);
+  padding: 12px 18px;
+  color: #fff;
+}
+
+.main-nav .crumbs {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* ===========================
+   البانر
+=========================== */
+.banner {
+  background: linear-gradient(90deg, var(--green), var(--dark-green));
+  color: #fff;
+  padding: 30px;
+  border-radius: 6px;
+  margin: 18px 0;
+  text-align: center;
+  font-size: 18px;
+}
+
+.green-banner {
+  background: #4CAF50 !important;
+  font-size: 22px;
+}
+
+/* ===========================
+   الواجهة الرئيسية
+=========================== */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 15px;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 20px;
+}
+
+/* ===========================
+   القائمة الجانبية (Sidebar)
+=========================== */
+.sidebar {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  padding: 12px;
+  border-radius: 6px;
+  height: max-content;
+}
+
+.sidebar h4 {
+  margin: 0 0 8px;
+  color: var(--dark-green);
+}
+
+.category-list li {
+  padding: 10px 6px;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.category-list a {
+  text-decoration: none;
+  color: var(--dark-green);
+  display: block;
+}
+
+/* ===========================
+   المنتجات (Grid)
+=========================== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 6px;
+  padding: 12px;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.card h3 {
+  margin: 10px 0 6px;
+  font-size: 16px;
+}
+
+.price {
+  color: var(--dark-green);
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.btn {
+  background: var(--green);
+  color: #fff;
+  padding: 8px 12px;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.request-btn {
+  background: #2b8b2d;
+}
+
+/* ===========================
+   الواتساب العائم
+=========================== */
+.whatsapp-float {
+  position: fixed;
+  left: 18px;
+  bottom: 18px;
+  background: #25D366;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+  z-index: 999;
+}
+
+.whatsapp-float img {
+  width: 26px;
+}
+
+/* ===========================
+   الأقسام السفلية
+=========================== */
+.categories {
+  background: #355E3B;
+  color: #fff;
+  padding: 20px;
+}
+
+.categories h3 {
+  margin-bottom: 15px;
+}
+
+.categories ul {
+  list-style: none;
+  padding: 0;
+  line-height: 2;
+  cursor: pointer;
+}
+
+/* ===========================
+   الخريطة
+=========================== */
+.map {
+  background: #e9e9e9;
+  padding: 20px;
+}
+
+/* ===========================
+   المقالات
+=========================== */
+.articles {
+  background: #355E3B;
+  color: #fff;
+  padding: 20px;
+}
+
+#articlesList li {
+  padding: 4px 0;
+}
+
+/* البوب أب */
+#articlePopup {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  backdrop-filter: blur(3px);
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.popup-box {
+  background: #fff;
+  padding: 20px;
+  width: 90%;
+  max-width: 500px;
+  border-radius: 10px;
+  position: relative;
+}
+
+#closePopup {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* ===========================
+   الفوتر
+=========================== */
+.footer {
+  background: var(--dark-green);
+  color: #fff;
+  padding: 18px;
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* ===========================
+   الريسبونسيف
+=========================== */
+
+@media (max-width: 992px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .sidebar {
+    order: 2;
+  }
+}
+
+@media (max-width: 600px) {
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .header-search input {
+    padding: 10px 45px 10px 14px;
+  }
+
+  .main-nav .crumbs {
+    flex-direction: column;
+    gap: 8px;
+  }
+}

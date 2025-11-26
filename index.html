@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>متجر زراعي</title>
+    
+    <!-- ربط ملف التنسيقات -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="menu-btn">☰ القائمة</div>
+
+<div id="side-menu">
+  <div id="close-menu">×</div>
+
+  <h3>القائمة الرئيسية</h3>
+  <ul class="side-filter">
+    <li data-filter="all">عرض جميع المنتجات</li>
+    <li data-filter="pesticides">مبيدات</li>
+    <li data-filter="compost">كمبوست</li>
+    <li data-filter="seeds">بذور</li>
+    <li data-filter="seedlings">شتلات</li>
+    <li data-filter="landscape">لاندسكيب</li>
+  </ul>
+
+  <h3>تصنيفات المنتج</h3>
+  <ul class="side-filter2">
+    <li data-filter="herbs">أعشاب مجففة</li>
+    <li data-filter="seeds">بذور زراعية</li>
+    <li data-filter="pesticides">مبيدات وأسمدة زراعية</li>
+    <li data-filter="seedlings">شتلات وبذور</li>
+    <li data-filter="landscape">منتجات لاندسكيب</li>
+  </ul>
+
+  <h3>تغيير اللغة</h3>
+  <ul>
+    <li><a href="#" id="lang-ar">العربية</a></li>
+    <li><a href="#" id="lang-en">English</a></li>
+  </ul>
+
+</div>
+
+<div class="topbar">
+  الشحن يبدأ من يوم السبت بالجيرة والقاهرة ومتوفّر الشحن لجميع المحافظات
+</div>
+
+<header class="header">
+  <div class="header-info">
+    <span>📅 17 نوفمبر 2025</span>
+    <span>📞 01152555904</span>
+    <span>⏰ 09:00 ص - 06:00 م</span>
+    <span>✉️ EMAIL</span>
+  </div>
+
+  <div class="header-center">
+    <div class="logo-title">🌿MATO GROUP🌿</div>
+    <small>شركة متخصصة في بيع المستلزمات الزراعية</small>
+  </div>
+
+  <div class="header-search">
+    <input id="searchInput" type="text" placeholder="اكتب المراد البحث عنه .....">
+    <span class="search-icon">🔍</span>
+
+    <select id="filterSelect">
+      <option value="all">جميع التصنيفات</option>
+      <option value="pesticides">مبيدات و أسمدة</option>
+      <option value="compost">كمبوست وتربة</option>
+      <option value="seeds">بذور</option>
+      <option value="seedlings">شتلات</option>
+      <option value="landscape">لاندسكيب وديكور</option>
+      <option value="herbs">أعشاب مجففة</option>
+    </select>
+  </div>
+</header>
+
+<nav class="main-nav">
+  <div class="crumbs container">
+    <div class="title">أفضل مبيدات حشرية و أسمدة زراعية مرخصة...</div>
+
+    <div class="sort">
+      <select id="sortSelect">
+        <option value="default">الترتيب الافتراضي</option>
+        <option value="price-asc">الأقل سعرًا</option>
+        <option value="price-desc">الأعلى سعرًا</option>
+      </select>
+    </div>
+  </div>
+</nav>
+
+<main class="container">
+
+  <div class="banner">
+    <p>مرحبًا بك في متجرنا — اختر المنتج واطلبه عبر واتساب</p>
+  </div>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h4>أقسام المنتجات</h4>
+      <ul class="category-list" id="categoryList">
+        <li><a data-filter="all" href="#">الكل</a></li>
+        <li><a data-filter="pesticides" href="#">مبيدات و أسمدة</a></li>
+        <li><a data-filter="compost" href="#">كمبوست وتربة</a></li>
+        <li><a data-filter="seeds" href="#">بذور</a></li>
+        <li><a data-filter="seedlings" href="#">شتلات</a></li>
+        <li><a data-filter="landscape" href="#">لاندسكيب وديكور</a></li>
+        <li><a data-filter="herbs" href="#">أعشاب مجففة</a></li>
+      </ul>
+    </aside>
+
+    <section>
+      <div class="grid" id="productsGrid"></div>
+    </section>
+  </div>
+
+</main>
+
+<section class="banner green-banner">
+  🌿 أفضل مبيدات وأسمدة + شتلات مرخصة + بذور محاصيل 🌿
+</section>
+
+<section class="categories">
+  <h3>الأقسام</h3>
+  <ul id="bottomCategories">
+    <li data-filter="pesticides">مبيدات</li>
+    <li data-filter="fertilizers">أسمدة</li>
+    <li data-filter="seedlings">شتلات</li>
+    <li data-filter="seeds">بذور</li>
+    <li data-filter="landscape">لاندسكيب</li>
+    <li data-filter="sterilization">تعقيم</li>
+    <li data-filter="pestcontrol">مكافحة حشرات</li>
+  </ul>
+</section>
+
+<section class="map">
+  <h3>موقعنا على الخريطة</h3>
+  <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="250"></iframe>
+</section>
+
+<section class="articles">
+  <h3>آخر المقالات</h3>
+  <ul id="articlesList" style="display:none;">
+    <li data-article="أفضل المبيدات والأسمدة الزراعية في السوق المصري">أفضل المبيدات...</li>
+    <li data-article="الكمبوست السائل وفوائده في الزراعة الحديثة">الكمبوست السائل...</li>
+    <li data-article="معلومات عن شتلة الستيفيا">شتلة الستيفيا</li>
+    <li data-article="أجود طرق طرد الطيور بالمزارع">طرق طرد الطيور</li>
+    <li data-article="الزراعة العضوية">الزراعة العضوية</li>
+  </ul>
+</section>
+
+<div id="articlePopup">
+  <div class="popup-box">
+    <span id="closePopup">×</span>
+    <h3 id="popupTitle"></h3>
+    <p id="popupContent"></p>
+  </div>
+</div>
+
+<a class="whatsapp-float" href="https://wa.me/+201114814283" target="_blank">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg">
+</a>
+
+<footer class="footer">
+  <div class="container">جميع الحقوق محفوظة © 2025 MATO GROUP</div>
+</footer>
+
+<!-- ربط ملف الجافاسكربت -->
+<script src="script.js"></script>
+
+</body>
+</html>
